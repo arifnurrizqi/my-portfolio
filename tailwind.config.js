@@ -4,6 +4,7 @@ module.exports = {
   theme: {
     extend: {
         colors: {
+            ink: '#07110f', panel: '#101b18', sand: '#f1eee6', signal: '#caff33',
             primary: {
                 DEFAULT: '#2563EB',
                 dark: '#1D4ED8',

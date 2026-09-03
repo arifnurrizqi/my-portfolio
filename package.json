@@ -22,7 +22,7 @@
     "update-browserslist-db": "^1.1.3"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "npm run tail-prod",
     "tail-dev": "tailwindcss -i ./src/input.css -o ./public/output.css --watch",
     "tail-prod": "tailwindcss -i ./src/input.css -o ./public/output.css --minify"
   },
