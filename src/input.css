@@ -1,5 +1,42 @@
 @tailwind base;@tailwind components;@tailwind utilities;
 
+.hero .hero-title {
+  font-size: clamp(2.5rem, 5.4vw, 5.5rem);
+  line-height: 0.98;
+  overflow-wrap: anywhere;
+}
+
+.project-link {
+  color: #caff33;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.service-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.service-grid .project-body h3 {
+  margin-top: 0;
+}
+
+.assignment-list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  color: #f1eee6b3;
+}
+
+.timeline.earlier-experience {
+  margin-top: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .service-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
 .project .project-cover {
   width: 100%;
   aspect-ratio: 16 / 10;
